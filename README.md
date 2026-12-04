@@ -5,15 +5,15 @@
 [documentation]: https://refarch.oss.muenchen.de/
 [contribution-documentation]: https://refarch.oss.muenchen.de/contribute
 [itm-opensource]: https://opensource.muenchen.de/
-[license]: ../LICENSE
-[code-of-conduct]: ./CODE_OF_CONDUCT.md
+[license]: LICENSE
+[code-of-conduct]: CODE_OF_CONDUCT.md
 
 [refarch-templates-documentation]: https://refarch.oss.muenchen.de/templates
 [refarch-templates-code]: https://github.com/it-at-m/refarch-templates
 [gateway-documentation]: https://refarch.oss.muenchen.de/gateway
-[gateway-code]: ../refarch-gateway
+[gateway-code]: refarch-gateway
 [integrations-documentation]: https://refarch.oss.muenchen.de/integrations
-[integrations-code]: ../refarch-integrations
+[integrations-code]: refarch-integrations
 [spring-documentation]: https://spring.io/
 [vuejs-documentation]:  https://vuejs.org/
 
