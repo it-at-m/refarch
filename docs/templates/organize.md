@@ -66,7 +66,7 @@ If you have a larger project with more stakeholders, we recommend using more com
 
 ## Code of Conduct
 
-The Code of Conduct (which can be found in `../../CODE_OF_CONDUCT.md`) outlines expected behaviors to ensure a respectful and inclusive environment for all contributors.
+The Code of Conduct (which can be found in `CODE_OF_CONDUCT.md` in the template root) outlines expected behaviors to ensure a respectful and inclusive environment for all contributors.
 
 This document promotes collaboration by addressing harassment and discrimination, fostering a culture where everyone feels safe and valued.
 
