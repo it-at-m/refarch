@@ -11,7 +11,7 @@
 [refarch-issues-link]: https://github.com/it-at-m/refarch/issues
 [refarch-templates-issues-link]: https://github.com/it-at-m/refarch-templates/issues
 [contribution-guideline-link]: https://github.com/it-at-m/refarch
-[code-of-conduct-link]: https://github.com/it-at-m/refarch/blob/main/.github/CODE_OF_CONDUCT.md
+[code-of-conduct-link]: https://github.com/it-at-m/refarch/blob/main/CODE_OF_CONDUCT.md
 
 Thank you for your interest in contributing to our project! We welcome contributions from everyone, whether you are a seasoned developer or just starting out. This page provides all the information you need to get involved.
 

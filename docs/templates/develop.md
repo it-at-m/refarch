@@ -384,7 +384,7 @@ are always syntactically correct. We therefore suggest that you do not remove th
 
 ## CODEOWNERS
 
-The **CODEOWNERS** file (found under the `.github` directory of the template) is an essential tool in version control systems like GitHub.
+The **CODEOWNERS** file (found in the root directory of the template) is an essential tool in version control systems like GitHub.
 
 It specifies who is responsible for different parts of the project, ensuring that the right people are involved in code reviews.
 When modifications are made to these files, the designated owners receive a review request automatically, enhancing code quality and accountability.
