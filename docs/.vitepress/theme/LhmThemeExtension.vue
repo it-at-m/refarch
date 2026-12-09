@@ -55,10 +55,10 @@ const initMermaid = () => {
 onMounted(initMermaid);
 
 watch(
-    () => isDark.value,
-    () => {
-      initMermaid();
-    }
+  () => isDark.value,
+  () => {
+    initMermaid();
+  }
 );
 </script>
 
