@@ -64,8 +64,6 @@ It is best suited for simple workflows (like simple Kanban boards with backlog, 
 If management across multiple repositories and more customization like custom columns, automation and more is required use [GitHub Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects).
 It is best suited for projects with multiple workstreams, dependencies and teams that require a centralized overview of progress and priorities.
 
-If you have a larger project with more stakeholders apart from developers, it's recommended using more comprehensive solutions like Jira.
-
 ## Code of Conduct
 
 The Code of Conduct (which can be found in `CODE_OF_CONDUCT.md` in the template root) outlines expected behaviors to ensure a respectful and inclusive environment for all contributors.
