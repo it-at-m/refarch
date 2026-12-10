@@ -1,7 +1,7 @@
 [open-issues]: https://github.com/it-at-m/refarch/issues
 [new-issue]: https://github.com/it-at-m/refarch/issues/new/choose
 [milestones]: https://github.com/it-at-m/refarch/milestones
-[project-board]: https://github.com/orgs/it-at-m/projects/17
+[issue-board]: https://github.com/it-at-m/refarch/issues/views/MDQ6VmlldzM5NTg2
 [documentation]: https://refarch.oss.muenchen.de/
 [contribution-documentation]: https://refarch.oss.muenchen.de/contribute
 [itm-opensource]: https://opensource.muenchen.de/
@@ -45,7 +45,7 @@ The following list contains the available components. Each of them is described 
 ## Roadmap
 
 See the [open issues][open-issues] for a full list of proposed features (and known issues).
-To get a better overview on what's currently being worked on, check out our [project board][project-board].
+To get a better overview on what's currently being worked on, check out our [ongoing issue board][issue-board].
 We often also plan our issues in [milestones][milestones].
 
 ## Contributing

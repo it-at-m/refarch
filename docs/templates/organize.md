@@ -56,13 +56,15 @@ Please check the official [GitHub documentation](https://docs.github.com/en/comm
 Note that not all checkpoint items might be relevant for your project, so you have to adjust the template to your own needs.
 :::
 
-## GitHub Projects
+## GitHub Issue Views and Projects
 
-For the RefArch, we currently use [GitHub Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects) for project management.
+For the RefArch, we currently use [Issue Views (preview feature)](https://blog.github.com/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview/#repository-boards) to manage work.
+It is best suited for simple workflows (like simple Kanban boards with backlog, implementation, review and done phases) in a single repository.
 
-It is best suited for smaller projects that do not require extensive project management and have fewer stakeholders.
+If management across multiple repositories and more customization like custom columns, automation and more is required use [GitHub Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects).
+It is best suited for projects with multiple workstreams, dependencies and teams that require a centralized overview of progress and priorities.
 
-If you have a larger project with more stakeholders, we recommend using more comprehensive solutions like Jira.
+If you have a larger project with more stakeholders apart from developers, it's recommended using more comprehensive solutions like Jira.
 
 ## Code of Conduct
 
