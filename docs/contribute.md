@@ -6,8 +6,8 @@
 [refarch-templates-repo-link]: https://github.com/it-at-m/refarch-templates
 [refarch-milestone-link]: https://github.com/it-at-m/refarch/milestones
 [refarch-templates-milestone-link]: https://github.com/it-at-m/refarch-templates/milestones
-[refarch-board-link]: https://github.com/orgs/it-at-m/projects/17
-[refarch-templates-board-link]: https://github.com/orgs/it-at-m/projects/16
+[refarch-board-link]: https://github.com/it-at-m/refarch/issues/views/MDQ6VmlldzM5NTg2
+[refarch-templates-board-link]: https://github.com/it-at-m/refarch-templates/issues/views/MDQ6VmlldzM5NDcz
 [refarch-issues-link]: https://github.com/it-at-m/refarch/issues
 [refarch-templates-issues-link]: https://github.com/it-at-m/refarch-templates/issues
 [contribution-guideline-link]: https://github.com/it-at-m/refarch
@@ -33,10 +33,10 @@ Milestones help us track the progress of our project and set goals for upcoming 
 We try to keep the milestones in sync in terms of naming and fulfillment date as best as possible.
 :::
 
-### Project Boards
+### Ongoing Issue Boards
 
-Our project boards provide a visual representation of the tasks and issues we are working on. You can check the status of ongoing work and see what you can help with.
-Just like with the milestones, we also have two separate project boards.
+Our ongoing issue boards provide a visual representation of the tasks and issues we are currently working on. You can check the status of ongoing work and see what you can help with.
+Just like with the milestones, we also have two separate ongoing issue boards.
 
 - [refarch-templates board][refarch-templates-board-link]
 - [refarch board][refarch-board-link]
