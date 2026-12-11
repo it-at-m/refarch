@@ -36,6 +36,6 @@ nbdist/
 *.tfvars
 *.tfvars.json
 
-# Additional
-$(pwd)
+# Node
+node_modules
 
