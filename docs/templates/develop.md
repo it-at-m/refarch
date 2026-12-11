@@ -13,28 +13,15 @@ The following diagram visualizes the local development setup and all involved co
 Those will be further explained below:
 
 ```mermaid
----
-config:
-  htmlLabels: false
----
-flowchart LR
+flowchart TB
     classDef browser fill:#eeeeee,stroke:#444,color:#111;
     classDef pod fill:#d8c6ff,stroke:#444,color:#111;
     classDef maven fill:#ffe0b2,stroke:#444,color:#111;
     classDef npm fill:#ffd4d4,stroke:#444,color:#111;
 
-    subgraph Legend
-        NODE["`**Node.js / npm**`" project]
-        MAVEN["`**JDK / Maven**`" project]
-        POD["`**Podman**`" container image]
-
-        class NODE npm;
-        class MAVEN maven;
-        class POD pod;
-    end
-
     subgraph Local Development Setup
         direction LR
+
         B{{"`**Browser**`"}}
         AG["`**API Gateway**`"]
         FE["`**Vite Dev Server**<br/> (Vue / Vuetify)`"]
@@ -62,6 +49,18 @@ flowchart LR
         click BE "./develop#maven"
         click DB "https://www.postgresql.org/"
         click KC "https://www.keycloak.org/"
+    end
+
+    subgraph Legend
+        direction LR
+
+        NODE["`**Node.js / npm**`" project]
+        MAVEN["`**JDK / Maven**`" project]
+        POD["`**Podman**`" container images]
+
+        class NODE npm;
+        class MAVEN maven;
+        class POD pod;
     end
 ```
 

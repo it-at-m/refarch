@@ -65,6 +65,7 @@ export default defineConfig({
       {
         text: "Architecture",
         link: "/architecture",
+        collapsed: true,
         items: [
           {
             text: "Application Basics",
