@@ -16,7 +16,7 @@ Depending on the image source, the correct SHA can be found for:
 - **RedHat Image Catalog**: Check "Get this image -> Image identifiers -> Manifest List Digest" on the image page
 - **GitHub**: Use SHA at the top directly underneath the tag name, not the SHA listed in "OS/Arch"
 - **DockerHub**: Use "Index Digest", not "Manifest Digest"
-  :::
+:::
 
 By default, applications based on the RefArch Templates are built for **AMD64** and **ARM64** hardware architectures.
 
