@@ -45,7 +45,13 @@ export default defineConfig({
         items: [
           { text: "Known Issues", link: "/support/known-issues" },
           { text: "Migration", link: "/support/migration" },
-          { text: "Release Strategy", link: "/support/release-strategy" },
+        ],
+      },
+      {
+        text: "Management",
+        items: [
+          { text: "Goals and Prioritization", link: "/management/goals" },
+          { text: "Release Strategy", link: "/management/release-strategy" },
         ],
       },
       { text: "Contribute", link: "/contribute" },
@@ -141,7 +147,13 @@ export default defineConfig({
             text: "Migration",
             link: "/support/migration",
           },
-          { text: "Release Strategy", link: "/support/release-strategy" },
+        ],
+      },
+      {
+        text: "Management",
+        items: [
+          { text: "Goals and Prioritization", link: "/management/goals" },
+          { text: "Release Strategy", link: "/management/release-strategy" },
         ],
       },
     ],
