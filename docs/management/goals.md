@@ -1,4 +1,4 @@
-# Goals and prioritization
+# Goals and Prioritization
 
 This page describes the goals of the RefArch, how topics are assessed and prioritized, and how adoption and outcomes are followed up after implementation.
 
@@ -8,30 +8,29 @@ The following goals describe the direction we want to pursue, not guarantees abo
 
 ### Lead the way
 
-The RefArch should be a pioneer and an enabler for application development. It should introduce new tools, techniques and ideas and make improvements available to projects through shared solutions.
+We aim to make the RefArch a pioneer and an enabler for application development by evaluating and introducing new tools, techniques and ideas and making improvements available to projects through shared solutions.
 
 ### Reduce lifecycle management effort
 
-The RefArch should reduce lifecycle management effort by handling shared concerns centrally and making updates easier for individual applications.
+By handling shared concerns centrally and making updates easier for individual applications, we want to reduce lifecycle management effort.
 
 - Keep RefArch projects aligned with current templates and dependencies.
 - Automate lifecycle management to reduce repetitive work in projects.
 - Make regular updates a straightforward part of development rather than a major undertaking.
 
-One aspiration is that a RefArch project can be updated within one day, provided it has the necessary tests. This is a goal, not a guarantee for every project or update.
+One aspiration is that a RefArch project can be updated within one day, provided it has the necessary tests.
 
 ### Reduce complexity and enable effective development
 
-The RefArch should provide a strong technical starting point with little configuration effort, and help teams develop applications effectively thereafter.
+Our goal is to provide a strong technical starting point with little configuration effort and help teams develop applications effectively thereafter.
 
 - Abstract technical complexity and reduce developers' cognitive load.
-- Make best practices available across applications.
-- Provide reusable integration components, examples and a point of reference for common and special cases.
-- Help teams benefit from knowledge and solutions developed in other applications.
+- Share best practices, knowledge and solutions across applications.
+- Provide reusable integration components, examples and a point of reference for common and complex recurring cases.
 
 ### Build knowledge and involve the development community
 
-The RefArch should build shared knowledge and take the development community along as it evolves.
+Building shared knowledge and involving the development community are central to how we want the RefArch to evolve.
 
 - Offer workshops and training on relevant tools, techniques and changes.
 - Make relevant topics and changes transparent to developers and projects.
@@ -40,11 +39,11 @@ The RefArch should build shared knowledge and take the development community alo
 
 ## Topic assessment and prioritization
 
-Ideas can originate from surveys, lifecycle management, IT security or projects. We record and assess them before deciding how to proceed.
+Ideas can originate from surveys, lifecycle management, IT security or projects. Anyone can record an idea as an issue in the relevant repository.
 
 ```mermaid
 flowchart TD
-    ideas[Ideas] --> issue[Author creates GitHub issue]
+    ideas[Ideas] --> issue[Author creates issue in relevant repository]
     issue --> initial[RefArch maintainer performs initial assessment]
     initial --> meeting[RefArch team discusses the topic]
     meeting --> refine[Refine assessment]
@@ -73,16 +72,16 @@ Explore topics are new topics that first need investigation. We use fixed timebo
 
 We assess each Improve topic against four criteria:
 
-1. **Contribution to goals:** How strongly does the topic contribute to our [goals](#goals)?
+1. **Contribution to goals:** Which of our [goals](#goals) does the topic contribute to, and why?
 2. **Effort:** How much work is required centrally for the RefArch and decentrally for RefArch projects and services?
-3. **Impact, outcome and reach:** What value does the improvement provide, and how widely is that value distributed?
-4. **Breaking change:** Would the improvement introduce a breaking change?
+3. **Impact, outcome and reach:** What concrete effect does the improvement have in projects (outcome), what broader effect does it have (impact), and how many projects benefit (reach)?
+4. **Breaking change:** Must existing projects adopt the change, and can they retain the previous behavior, for example through configuration? Assess this from the perspective of existing projects: an optional feature is not breaking for them if they do not have to adopt it, even if it is breaking in the template.
 
-Each assessment must include a rationale for every criterion. Together, these assessments inform the decision on implementation and the topic's position in the backlog.
+RefArch maintainers assess topics based on these criteria without a fixed scale. Each assessment must include a rationale for every criterion. Together, these assessments inform the decision on implementation and the topic's position in the backlog.
 
 ## Follow-up and outcome measurement
 
-After implementing a change, we follow up on its adoption and compare the observed outcome with the value anticipated during assessment. Adoption shows whether projects use a change; feedback helps us understand whether it delivers the expected value.
+After implementing a change, we follow up on its adoption and compare the observed outcome with the value anticipated during assessment. Adoption shows whether projects use a change, feedback helps us understand whether it delivers the expected value.
 
 ```mermaid
 flowchart LR
@@ -93,6 +92,8 @@ flowchart LR
 ```
 
 To keep the effort manageable, we examine adoption for two to three features per quarter. We inspect the relevant RefArch projects, using automation where possible, and gather feedback through community surveys and direct conversations with individual projects.
+
+We decide how to address the findings on a case-by-case basis. They may lead to new issues, for example when adoption is low or further improvements are needed.
 
 We keep the set of measures small:
 
