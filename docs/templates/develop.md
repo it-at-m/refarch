@@ -161,7 +161,7 @@ This is automatically handled by Vite using the [Vuetify Vite Plugin](https://gi
 
 #### JavaScript / TypeScript / Vue
 
-[Prettier](https://prettier.io/) and [ESLint](https://eslint.org/) are used for linting and code formatting JavaScript, TypeScript and Vue-based code.
+[Oxfmt](https://oxc.rs/docs/guide/usage/formatter.html) and [ESLint](https://eslint.org/) are used for linting and code formatting JavaScript, TypeScript and Vue-based code.
 Additionally, [vue-tsc](https://github.com/vuejs/language-tools/tree/master/packages/tsc) is used for running type-checking when working with TypeScript.
 
 You can run those tools in combination by using the following npm scripts:
@@ -175,10 +175,10 @@ Not all issues are auto-fixable, so you still might have some manual work to do 
 
 The tools are configured through the respective configuration files
 
-- Prettier: `.prettierrc.json` (points to a [centralized configuration](https://github.com/it-at-m/itm-prettier-codeformat))
+- Oxfmt: `.oxfmtrc.json` (relies on defaults and some changes from old [prettier](https://prettier.io/) configuration)
 - ESLint: `eslint.config.js` (configuration part of the templates)
 
-By default, the `.prettierignore` file is used to skip files for both Prettier and ESLint.
+By default, the `.gitignore` file is used to skip files for both Oxfmt and ESLint.
 
 #### Java
 
