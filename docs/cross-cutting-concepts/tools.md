@@ -56,9 +56,7 @@ The file is included by default in the RefArch templates.
 ```json5
 {
   $schema: "https://docs.renovatebot.com/renovate-schema.json",
-  extends: [
-    "github>it-at-m/refarch//refarch-tools/refarch-renovate/refarch-renovate-config.json5",
-  ],
+  extends: ["github>it-at-m/refarch//refarch-tools/refarch-renovate/refarch-renovate-config.json5"],
 }
 ```
 

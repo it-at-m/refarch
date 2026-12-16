@@ -225,7 +225,5 @@ const showOptionalText = useHasAnyRole(Role.WRITER);
 ```
 
 ```html
-<p v-if="showOptionalText">
-  This is an optional text only visible with WRITER role
-</p>
+<p v-if="showOptionalText">This is an optional text only visible with WRITER role</p>
 ```
